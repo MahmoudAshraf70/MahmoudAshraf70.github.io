@@ -172,6 +172,8 @@ html[lang=ar] .note i{margin-right:0;margin-left:8px}
 .heroR .ledger table{font-size:12px}.heroR .ledger td,.heroR .ledger th{padding:6px 0}.heroR .ledger small,.heroR .ledger .ok{font-size:11px}
 html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledger{margin:-46px -34px 0 auto;transform:rotate(1.6deg)}
 @media(max-width:860px){.heroR{margin:20px auto 0;max-width:360px}.heroR .ledger{width:auto;margin:-36px 10px 0;transform:none;padding:20px}html[lang=ar] .heroR .ledger{margin:-36px 10px 0;transform:none}}
+.learn.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:1000px){.learn.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -197,10 +199,11 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
    <tr><td><span class="en">Accounts receivable</span><span class="ar" lang="ar">العملاء</span></td><td>1,472,000</td><td></td></tr>
    <tr><td><span class="en">Accounts payable</span><span class="ar" lang="ar">الموردون</span></td><td></td><td>563,200</td></tr>
    <tr><td><span class="en">Contract revenue</span><span class="ar" lang="ar">إيرادات العقود</span></td><td></td><td>1,800,000</td></tr>
-   <tr class="t"><td><span class="en">Totals, all accounts</span><span class="ar" lang="ar">إجمالي كل الحسابات</span></td><td>&hellip;</td><td>&hellip;</td></tr>
+   <tr><td><span class="en">Other accounts (28)</span><span class="ar" lang="ar">حسابات أخرى (28)</span></td><td>3,077,940</td><td>3,195,440</td></tr>
+    <tr class="t"><td><span class="en">Totals, all accounts</span><span class="ar" lang="ar">إجمالي كل الحسابات</span></td><td>5,558,640</td><td>5,558,640</td></tr>
   </table>
   <div class="ok"><span class="en">Debits equal credits. Bank reconciled.</span><span class="ar" lang="ar">المدين يساوي الدائن. والبنك مطابق.</span></div>
-  <small><span class="en">Excerpt from my fictional case study below. Invented figures.</span><span class="ar" lang="ar">مقتطف من دراسة الحالة الافتراضية أدناه. الأرقام مُختلقة.</span></small>
+  <small><span class="en">All 32 accounts of my fictional case study below, grouped. Invented figures.</span><span class="ar" lang="ar">كل حسابات دراسة الحالة الافتراضية أدناه (32 حسابًا) مجمّعة. الأرقام مُختلقة.</span></small>
  </aside></div>
 </div></header>
 
@@ -255,8 +258,8 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
    <span class="tag"><span class="en">Illustrative case &middot; fictional company</span><span class="ar" lang="ar">حالة توضيحية &middot; شركة افتراضية</span></span>
    <p><span class="en">Northline Contracting Co., March 2026. I recorded 14 transactions, posted 7 month-end adjustments, built the trial balance, produced the income statement and balance sheet, and reconciled the bank.</span><span class="ar" lang="ar">شركة Northline للمقاولات، مارس 2026. سجّلت 14 عملية، وأجريت 7 تسويات لنهاية الشهر، وأعددت ميزان المراجعة وقائمة الدخل والميزانية، وطابقت البنك.</span></p>
    <p><span class="en">Debits equal credits at every stage, and assets equal liabilities plus equity.</span><span class="ar" lang="ar">المدين يساوي الدائن في كل مرحلة، والأصول تساوي الالتزامات وحقوق الملكية.</span></p>
-   <p class="fine"><span class="en">All figures are invented for this exercise and come from no employer or client. Full workings (PDF and Excel) available on request.</span><span class="ar" lang="ar">كل الأرقام مختلقة لهذا التمرين ولا تخص أي جهة عمل أو عميل. أوراق العمل الكاملة (PDF وExcel) متاحة عند الطلب.</span></p>
-   <div class="btns" style="margin-bottom:0"><a class="btn gold" href="https://wa.me/201032978945" data-msg="case"><span class="en">Request the full case</span><span class="ar" lang="ar">اطلب الحالة كاملة</span></a></div>
+   <p class="fine"><span class="en">All figures are invented for this exercise and come from no employer or client. Download the full workings as a PDF below, or ask me for the live Excel workbook.</span><span class="ar" lang="ar">كل الأرقام مختلقة لهذا التمرين ولا تخص أي جهة عمل أو عميل. حمّل أوراق العمل كاملة بصيغة PDF من الزرار، أو اطلب ملف الإكسل الحي.</span></p>
+   <div class="btns" style="margin-bottom:0"><a class="btn gold" href="Northline-Case-Study.pdf" download><span class="en">Download the full case (PDF)</span><span class="ar" lang="ar">حمّل الحالة كاملة (PDF)</span></a><a class="btn ghost" href="https://wa.me/201032978945" data-msg="case"><span class="en">Ask for the Excel workbook</span><span class="ar" lang="ar">اطلب ملف الإكسل</span></a></div>
   </div>
   <div class="kpis">
    <div class="kpi"><b>1.80M</b><span><span class="en">Contract revenue, EGP</span><span class="ar" lang="ar">إيرادات العقود، جنيه</span></span></div>
@@ -310,10 +313,9 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
 <section class="svc" id="learning"><div class="wrap">
  <div class="eyebrow"><span class="en">Always learning</span><span class="ar" lang="ar">تعلّم مستمر</span></div>
  <h2><span class="en">Courses in progress.</span><span class="ar" lang="ar">دورات قيد الدراسة.</span></h2>
- <p style="color:var(--ink2);max-width:640px"><span class="en">I study alongside work. These are in progress. No certificate has been issued yet.</span><span class="ar" lang="ar">أدرس بجانب عملي. هذه الدورات قيد الدراسة ولم تصدر لي شهادات بعد.</span></p>
- <div class="learn">
+ <p style="color:var(--ink2);max-width:640px"><span class="en">I study alongside work, and the DipIFR above covers my IFRS study. No certificate has been issued yet.</span><span class="ar" lang="ar">أدرس بجانب عملي، ودبلوم DipIFR أعلاه يغطي دراستي للمعايير الدولية. لم تصدر لي شهادات بعد.</span></p>
+ <div class="learn two">
   <div class="lrn"><span class="pill"><span class="en">In progress</span><span class="ar" lang="ar">قيد الدراسة</span></span><h3><span class="en">PFA programme</span><span class="ar" lang="ar">برنامج PFA</span></h3><p><span class="en">Financial accounting course, started November 2026.</span><span class="ar" lang="ar">دورة في المحاسبة المالية، بدأتها في نوفمبر 2026.</span></p></div>
-  <div class="lrn"><span class="pill"><span class="en">In progress</span><span class="ar" lang="ar">قيد الدراسة</span></span><h3>IFRS</h3><p><span class="en">Studying International Financial Reporting Standards. Started, not completed.</span><span class="ar" lang="ar">أدرس معايير التقارير المالية الدولية. بدأت ولم أكمل بعد.</span></p></div>
   <div class="lrn"><span class="pill"><span class="en">In progress</span><span class="ar" lang="ar">قيد الدراسة</span></span><h3><span class="en">Xero basics</span><span class="ar" lang="ar">أساسيات Xero</span></h3><p><span class="en">Xero Central &ldquo;Get started&rdquo; path, started November 2026.</span><span class="ar" lang="ar">مسار &ldquo;Get started&rdquo; من Xero Central، بدأته في نوفمبر 2026.</span></p></div>
  </div>
 </div></section>
@@ -322,14 +324,14 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
  <div class="eyebrow" style="color:var(--gold2)"><span class="en">Contact</span><span class="ar" lang="ar">تواصل معي</span></div>
  <h2><span class="en">Ready to hand off<br>your <em>books?</em></span><span class="ar" lang="ar">جاهز لتسليم<br><em>حساباتك؟</em></span></h2>
  <p><span class="en">Send me a message with what you need and when. I will reply with how I would handle it.</span><span class="ar" lang="ar">أرسل لي ما تحتاجه وموعده، وسأردّ عليك بطريقتي في تنفيذه.</span></p>
- <div class="cl"><a class="btn gold big" href="https://wa.me/201032978945" data-msg="site"><span class="en">WhatsApp</span><span class="ar" lang="ar">واتساب</span> <span dir="ltr">+20 103 297 8945</span></a><a class="btn ghost big" href="mailto:mashraf7079@gmail.com"><span class="en">Email</span><span class="ar" lang="ar">الإيميل</span> <span dir="ltr">mashraf7079@gmail.com</span></a><a class="btn ghost big" href="https://www.linkedin.com/in/mahmoud-ashraf-501119330"><span class="en">LinkedIn</span><span class="ar" lang="ar">لينكد إن</span></a><a class="btn ghost big" href="Mahmoud-Ashraf-CV.pdf" download><span class="en">Download CV (PDF)</span><span class="ar" lang="ar">حمّل السيرة الذاتية (PDF)</span></a></div>
+ <div class="cl"><a class="btn gold big" href="https://wa.me/201032978945" data-msg="site"><span class="en">WhatsApp</span><span class="ar" lang="ar">واتساب</span> <span dir="ltr">+20 103 297 8945</span></a><a class="btn ghost big" href="#" data-eml="1"><span class="en">Email me</span><span class="ar" lang="ar">راسلني بالإيميل</span></a><a class="btn ghost big" href="https://www.linkedin.com/in/mahmoud-ashraf-501119330"><span class="en">LinkedIn</span><span class="ar" lang="ar">لينكد إن</span></a><a class="btn ghost big" href="Mahmoud-Ashraf-CV.pdf" download><span class="en">Download CV (PDF)</span><span class="ar" lang="ar">حمّل السيرة الذاتية (PDF)</span></a></div>
 </div></section>
 <footer>&copy; 2026 <span class="en">Mahmoud Ashraf &middot; General Accountant</span><span class="ar" lang="ar">محمود أشرف &middot; محاسب عام</span></footer>
 <a class="float" href="https://wa.me/201032978945" data-msg="site"><span class="en">Message me on WhatsApp</span><span class="ar" lang="ar">راسلني على واتساب</span></a>
 <script>
 (function(){
-var M={en:{site:"Hello Mahmoud, I saw your website.",need:"Hello Mahmoud, I need help with accounting.",case:"Hello Mahmoud, please send the sample case."},
-ar:{site:"مرحبًا محمود، شاهدت موقعك.",need:"مرحبًا محمود، أحتاج مساعدة في المحاسبة.",case:"مرحبًا محمود، من فضلك أرسل لي نموذج الحالة."}};
+var M={en:{site:"Hello Mahmoud, I saw your website.",need:"Hello Mahmoud, I need help with accounting.",case:"Hello Mahmoud, please send me the Excel workbook of your sample case."},
+ar:{site:"مرحبًا محمود، شاهدت موقعك.",need:"مرحبًا محمود، أحتاج مساعدة في المحاسبة.",case:"مرحبًا محمود، من فضلك أرسل لي ملف الإكسل الخاص بنموذج الحالة."}};
 var T={en:"Mahmoud Ashraf | Remote General Accountant",ar:"محمود أشرف | محاسب عام عن بُعد"};
 function set(l){var h=document.documentElement;h.lang=l;h.dir=l==="ar"?"rtl":"ltr";document.title=T[l];
  var a=document.querySelectorAll("a[data-msg]");for(var i=0;i<a.length;i++){a[i].href="https://wa.me/201032978945?text="+encodeURIComponent(M[l][a[i].getAttribute("data-msg")]);}
@@ -338,6 +340,7 @@ var l="en";try{l=localStorage.getItem("lang")||"en"}catch(e){}
 if(location.hash==="#ar"||location.search==="?lang=ar")l="ar";if(location.hash==="#en"||location.search==="?lang=en")l="en";
 set(l);
 document.getElementById("langbtn").addEventListener("click",function(){set(document.documentElement.lang==="ar"?"en":"ar")});
+var em=document.querySelector("[data-eml]");if(em){em.addEventListener("click",function(e){e.preventDefault();var u="mashraf7079",d="gmail."+"com";location.href="mail"+"to:"+u+"@"+d;});}
 })();
 </script>
 </body>
