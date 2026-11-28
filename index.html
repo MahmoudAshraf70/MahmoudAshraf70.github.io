@@ -102,6 +102,8 @@ nav .btn{padding:11px 20px;font-size:11.5px}
 .job ul{list-style:none}
 .job li{position:relative;padding-left:20px;color:#3c443f;font-size:15.5px;margin:5px 0}
 .job li:before{content:"";position:absolute;left:0;top:11px;width:8px;height:1px;background:var(--gold)}
+.job.gap{opacity:.62}
+.job.gap h3{font-size:20px;font-weight:400;font-style:italic;color:var(--ink2)}
 .two{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:start}
 .side{background:var(--card);border:1px solid var(--line);padding:28px}
 .side h3{font-size:25px;margin-bottom:10px}
@@ -174,6 +176,23 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
 @media(max-width:860px){.heroR{margin:20px auto 0;max-width:360px}.heroR .ledger{width:auto;margin:-36px 10px 0;transform:none;padding:20px}html[lang=ar] .heroR .ledger{margin:-36px 10px 0;transform:none}}
 .learn.two{grid-template-columns:repeat(2,1fr)}
 @media(max-width:1000px){.learn.two{grid-template-columns:minmax(0,1fr)}}
+.evid{background:var(--paper);color:var(--ink);border-radius:18px;padding:30px 32px;margin-top:36px}
+.evid h3{font-size:24px;margin-bottom:6px}
+.evid .sub{color:var(--ink2);font-size:14px;margin-bottom:24px}
+.evid-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 44px}
+.ev.wide{grid-column:1/-1}
+.ev h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+.ev table{width:100%;border-collapse:collapse;font-size:14.5px}
+.ev td{padding:6px 4px;border-bottom:1px solid var(--line);color:#3c443f}
+.ev td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev tr.t td{font-weight:700;color:var(--ink);border-top:2px solid var(--ink);border-bottom:0}
+.ev tr.sub2 td:first-child{padding-left:18px;color:var(--ink2);font-size:13.5px}
+.odoo{margin-top:40px}
+.odoo h3{font-size:22px;margin-bottom:14px}
+.odoo figure{border-radius:14px;overflow:hidden;border:1px solid rgba(224,196,142,.25)}
+.odoo img{width:100%;display:block}
+.odoo .fine{margin-top:12px}
+@media(max-width:860px){.evid-grid{grid-template-columns:minmax(0,1fr)}.evid{padding:22px 18px}}
 </style>
 </head>
 <body>
@@ -195,12 +214,12 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
   <div class="top"><b><span class="en">Trial balance</span><span class="ar" lang="ar">ميزان المراجعة</span></b><span><span class="en">Sample case</span><span class="ar" lang="ar">حالة تجريبية</span></span></div>
   <table>
    <tr><th><span class="en">Account</span><span class="ar" lang="ar">الحساب</span></th><th><span class="en">Debit</span><span class="ar" lang="ar">مدين</span></th><th><span class="en">Credit</span><span class="ar" lang="ar">دائن</span></th></tr>
-   <tr><td><span class="en">Bank</span><span class="ar" lang="ar">البنك</span></td><td>1,008,700</td><td></td></tr>
-   <tr><td><span class="en">Accounts receivable</span><span class="ar" lang="ar">العملاء</span></td><td>1,472,000</td><td></td></tr>
-   <tr><td><span class="en">Accounts payable</span><span class="ar" lang="ar">الموردون</span></td><td></td><td>563,200</td></tr>
+   <tr><td><span class="en">Bank</span><span class="ar" lang="ar">البنك</span></td><td>1,020,700</td><td></td></tr>
+   <tr><td><span class="en">Accounts receivable</span><span class="ar" lang="ar">العملاء</span></td><td>1,172,000</td><td></td></tr>
+   <tr><td><span class="en">Accounts payable</span><span class="ar" lang="ar">الموردون</span></td><td></td><td>614,000</td></tr>
    <tr><td><span class="en">Contract revenue</span><span class="ar" lang="ar">إيرادات العقود</span></td><td></td><td>1,800,000</td></tr>
-   <tr><td><span class="en">Other accounts (28)</span><span class="ar" lang="ar">حسابات أخرى (28)</span></td><td>3,077,940</td><td>3,195,440</td></tr>
-    <tr class="t"><td><span class="en">Totals, all accounts</span><span class="ar" lang="ar">إجمالي كل الحسابات</span></td><td>5,558,640</td><td>5,558,640</td></tr>
+   <tr><td><span class="en">Other accounts (28)</span><span class="ar" lang="ar">حسابات أخرى (28)</span></td><td>3,359,940</td><td>3,138,640</td></tr>
+    <tr class="t"><td><span class="en">Totals, all accounts</span><span class="ar" lang="ar">إجمالي كل الحسابات</span></td><td>5,552,640</td><td>5,552,640</td></tr>
   </table>
   <div class="ok"><span class="en">Debits equal credits. Bank reconciled.</span><span class="ar" lang="ar">المدين يساوي الدائن. والبنك مطابق.</span></div>
   <small><span class="en">All 32 accounts of my fictional case study below, grouped. Invented figures.</span><span class="ar" lang="ar">كل حسابات دراسة الحالة الافتراضية أدناه (32 حسابًا) مجمّعة. الأرقام مُختلقة.</span></small>
@@ -226,7 +245,7 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
 
 <section class="svc" id="services"><div class="wrap">
  <div class="eyebrow"><span class="en">Services for firms and companies</span><span class="ar" lang="ar">خدمات للشركات والمؤسسات</span></div>
- <h2><span class="en">Hand me the accounting. Keep the focus on your business.</span><span class="ar" lang="ar">نحن نهتم بأرقامك، وأنت تهتم بنجاحك.</span></h2>
+ <h2><span class="en">Hand me the accounting. Keep the focus on your business.</span><span class="ar" lang="ar">سلّمني الحسابات، وركّز أنت على عملك.</span></h2>
  <div class="grid">
   <div class="card"><div class="n">01</div><h3><span class="en">Bookkeeping</span><span class="ar" lang="ar">مسك الدفاتر</span></h3><p><span class="en">Daily journal entries, payments and receipts, each with its supporting document.</span><span class="ar" lang="ar">قيود يومية ومدفوعات ومقبوضات، كلٌّ منها بمستنده.</span></p></div>
   <div class="card"><div class="n">02</div><h3><span class="en">Reconciliations</span><span class="ar" lang="ar">التسويات والمطابقات</span></h3><p><span class="en">Bank and cash accounts agreed to statements before the month closes.</span><span class="ar" lang="ar">مطابقة حسابات البنك والكاش بكشوف الحساب قبل إقفال الشهر.</span></p></div>
@@ -263,10 +282,59 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
   </div>
   <div class="kpis">
    <div class="kpi"><b>1.80M</b><span><span class="en">Contract revenue, EGP</span><span class="ar" lang="ar">إيرادات العقود، جنيه</span></span></div>
-   <div class="kpi"><b>327,260</b><span><span class="en">Net profit, EGP</span><span class="ar" lang="ar">صافي الربح، جنيه</span></span></div>
-   <div class="kpi"><b>38.9%</b><span><span class="en">Gross margin</span><span class="ar" lang="ar">هامش الربح الإجمالي</span></span></div>
-   <div class="kpi"><b>2.62</b><span><span class="en">Current ratio</span><span class="ar" lang="ar">نسبة التداول</span></span></div>
+   <div class="kpi"><b>81,260</b><span><span class="en">Net profit, EGP</span><span class="ar" lang="ar">صافي الربح، جنيه</span></span></div>
+   <div class="kpi"><b>16.7%</b><span><span class="en">Gross margin</span><span class="ar" lang="ar">هامش الربح الإجمالي</span></span></div>
+   <div class="kpi"><b>2.39</b><span><span class="en">Current ratio</span><span class="ar" lang="ar">نسبة التداول</span></span></div>
   </div>
+ </div>
+ <div class="evid">
+  <h3><span class="en">The workings, on the page.</span><span class="ar" lang="ar">أوراق العمل، على الصفحة.</span></h3>
+  <p class="sub"><span class="en">Condensed from the full case file. Every figure ties to the trial balance above and to the Excel workbook.</span><span class="ar" lang="ar">مختصرة من ملف الحالة الكامل. كل رقم مرتبط بميزان المراجعة أعلاه وبملف الإكسل.</span></p>
+  <div class="evid-grid">
+   <div class="ev">
+    <h4><span class="en">Income statement, condensed</span><span class="ar" lang="ar">قائمة الدخل، مختصرة</span></h4>
+    <table>
+     <tr><td><span class="en">Contract revenue</span><span class="ar" lang="ar">إيراد العقد</span></td><td>1,800,000</td></tr>
+     <tr class="sub2"><td><span class="en">Materials consumed</span><span class="ar" lang="ar">المواد المستخدمة</span></td><td>(640,000)</td></tr>
+     <tr class="sub2"><td><span class="en">Subcontractor costs</span><span class="ar" lang="ar">مقاولو الباطن</span></td><td>(400,000)</td></tr>
+     <tr class="sub2"><td><span class="en">Site labour</span><span class="ar" lang="ar">عمالة الموقع</span></td><td>(360,000)</td></tr>
+     <tr class="sub2"><td><span class="en">Equipment rental</span><span class="ar" lang="ar">إيجار المعدات</span></td><td>(100,000)</td></tr>
+     <tr class="t"><td><span class="en">Gross profit (16.7%)</span><span class="ar" lang="ar">مجمل الربح (16.7%)</span></td><td>300,000</td></tr>
+     <tr><td><span class="en">Operating expenses</span><span class="ar" lang="ar">المصروفات التشغيلية</span></td><td>(209,940)</td></tr>
+     <tr><td><span class="en">Finance costs, net</span><span class="ar" lang="ar">صافي تكاليف التمويل</span></td><td>(8,800)</td></tr>
+     <tr class="t"><td><span class="en">Net profit (4.5%)</span><span class="ar" lang="ar">صافي الربح (4.5%)</span></td><td>81,260</td></tr>
+    </table>
+   </div>
+   <div class="ev">
+    <h4><span class="en">Bank reconciliation</span><span class="ar" lang="ar">مطابقة البنك</span></h4>
+    <table>
+     <tr><td><span class="en">Balance per bank statement</span><span class="ar" lang="ar">رصيد كشف حساب البنك</span></td><td>905,700</td></tr>
+     <tr><td><span class="en">Add: deposit in transit</span><span class="ar" lang="ar">يُضاف: إيداع في الطريق</span></td><td>200,000</td></tr>
+     <tr><td><span class="en">Less: outstanding cheques</span><span class="ar" lang="ar">يُخصم: شيكات لم تُقدَّم للصرف</span></td><td>(85,000)</td></tr>
+     <tr class="t"><td><span class="en">Adjusted bank balance</span><span class="ar" lang="ar">الرصيد البنكي المعدل</span></td><td>1,020,700</td></tr>
+     <tr><td><span class="en">Balance per books</span><span class="ar" lang="ar">الرصيد الدفتري</span></td><td>1,020,700</td></tr>
+     <tr class="t"><td><span class="en">Difference</span><span class="ar" lang="ar">الفرق</span></td><td>0</td></tr>
+    </table>
+   </div>
+   <div class="ev wide">
+    <h4><span class="en">The 7 month-end adjustments</span><span class="ar" lang="ar">تسويات نهاية الشهر السبع</span></h4>
+    <table>
+     <tr><td><span class="en">A1 &middot; Depreciation of equipment</span><span class="ar" lang="ar">A1 &middot; إهلاك المعدات</span></td><td>15,000</td></tr>
+     <tr><td><span class="en">A2 &middot; Insurance expired</span><span class="ar" lang="ar">A2 &middot; التأمين المستحق عن الشهر</span></td><td>4,000</td></tr>
+     <tr><td><span class="en">A3 &middot; Salaries earned, not yet paid</span><span class="ar" lang="ar">A3 &middot; رواتب مستحقة لم تُدفع</span></td><td>14,000</td></tr>
+     <tr><td><span class="en">A4 &middot; Materials consumed</span><span class="ar" lang="ar">A4 &middot; المواد المستخدمة</span></td><td>640,000</td></tr>
+     <tr><td><span class="en">A5 &middot; Allowance for doubtful debts</span><span class="ar" lang="ar">A5 &middot; مخصص الديون المشكوك فيها</span></td><td>23,440</td></tr>
+     <tr><td><span class="en">A6 &middot; Bank charges</span><span class="ar" lang="ar">A6 &middot; مصاريف بنكية</span></td><td>3,500</td></tr>
+     <tr><td><span class="en">A7 &middot; Interest credited by the bank</span><span class="ar" lang="ar">A7 &middot; فائدة أضافها البنك</span></td><td>1,200</td></tr>
+     <tr class="t"><td><span class="en">Total, debits = credits</span><span class="ar" lang="ar">الإجمالي، مدين = دائن</span></td><td>701,140</td></tr>
+    </table>
+   </div>
+  </div>
+ </div>
+ <div class="odoo">
+  <h3><span class="en">Working in Odoo</span><span class="ar" lang="ar">شغلي على Odoo</span></h3>
+  <figure><img src="odoo-chart-redacted.png" alt="Screenshot of the Odoo chart of accounts Mahmoud works in, company details hidden"></figure>
+  <p class="fine"><span class="en">A screenshot of the chart of accounts I work in. Company details are hidden.</span><span class="ar" lang="ar">لقطة شاشة لشجرة الحسابات التي أعمل عليها. بيانات الشركة مخفية.</span></p>
  </div>
 </div></section>
 
@@ -283,6 +351,7 @@ html[lang=ar] .heroR{margin-left:0;margin-right:auto}html[lang=ar] .heroR .ledge
     <ul><li><span class="en">Daily entries, monthly bank reconciliations, customer and supplier account reviews.</span><span class="ar" lang="ar">القيود اليومية والتسويات البنكية الشهرية ومراجعة حسابات العملاء والموردين.</span></li><li><span class="en">Monthly, quarterly and annual reports, plus payroll.</span><span class="ar" lang="ar">تقارير شهرية وربع سنوية وسنوية، إضافة إلى الرواتب.</span></li></ul></div>
    <div class="job"><div class="when">04/2024 &ndash; 03/2025</div><h3><span class="en">Public Accountant</span><span class="ar" lang="ar">محاسب</span></h3><div class="co">Beltk</div>
     <ul><li><span class="en">Financial statements, monthly balance sheet and income statement.</span><span class="ar" lang="ar">القوائم المالية والميزانية وقائمة الدخل الشهرية.</span></li><li><span class="en">Expense and payroll bookkeeping, receivables and payables.</span><span class="ar" lang="ar">قيود المصروفات والرواتب، وحسابات العملاء والموردين.</span></li></ul></div>
+   <div class="job gap"><div class="when">07/2022 &ndash; 04/2024</div><h3><span class="en">Military service and a career break</span><span class="ar" lang="ar">الخدمة العسكرية واستراحة مهنية</span></h3></div>
    <div class="job"><div class="when">06/2021 &ndash; 07/2022</div><h3><span class="en">Accountant</span><span class="ar" lang="ar">محاسب</span></h3><div class="co">Starwood</div>
     <ul><li><span class="en">Monthly balance sheet and income statement, and employee payroll.</span><span class="ar" lang="ar">الميزانية وقائمة الدخل الشهرية، ورواتب الموظفين.</span></li></ul></div>
   </div>
